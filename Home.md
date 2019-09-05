@@ -4,4 +4,6 @@
 
 a. docker run -d --name cassandradb -p 9042:9042 cassandra
 
+b. docker exec -it cassandradb bash
+
 b. Run ColumnApp2, it has hardcoding port# 9042
