@@ -10,6 +10,8 @@ B. For ColumnApp2.java
 
 In cqlsh shell :
 
-a. 
+a. CREATE KEYSPACE IF NOT EXISTS myKeySpace WITH replication = {'class': 'SimpleStrategy', 'replication_factor' : 3};
+
+b. CREATE COLUMNFAMILY IF NOT EXISTS myKeySpace.books (id bigint PRIMARY KEY, name text);
 
 4. Run ColumnApp2, it has hardcoding port# 9042
