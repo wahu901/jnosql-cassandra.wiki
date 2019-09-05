@@ -16,6 +16,10 @@ b. CREATE COLUMNFAMILY IF NOT EXISTS myKeySpace.books (id bigint PRIMARY KEY, na
 
 4. Run ColumnApp2, it has hardcoding port# 9042
 
+In cqlsh shell:
 
+a. use mykeyspace;
+
+b. select * from books;
 
 PS : cqlsh tutorial : https://data-flair.training/blogs/cqlsh/
