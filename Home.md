@@ -2,6 +2,6 @@
 
 2. For ColumnApp2.java
 
-a. docker run -d --name casandra-instance -p 9042:9042 cassandra
+a. docker run -d --name cassandradb -p 9042:9042 cassandra
 
 b. Run ColumnApp2, it has hardcoding port# 9042
