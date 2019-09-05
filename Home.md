@@ -15,3 +15,7 @@ a. CREATE KEYSPACE IF NOT EXISTS myKeySpace WITH replication = {'class': 'Simple
 b. CREATE COLUMNFAMILY IF NOT EXISTS myKeySpace.books (id bigint PRIMARY KEY, name text);
 
 4. Run ColumnApp2, it has hardcoding port# 9042
+
+
+
+PS : cqlsh tutorial : https://data-flair.training/blogs/cqlsh/
